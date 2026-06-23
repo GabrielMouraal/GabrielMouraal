@@ -1,6 +1,6 @@
 # Olá, eu sou o Gabriel Moura 👋
 
-Sou formado em Análise e Desenvolvimento de Sistemas pela UNIESP e atualmente estou cursando Engenharia de Software. estou focando minha carreira em desenvolvimento web, como fullstack, no meu trabalho atual na Teeva trabalho atuo na área do Shopify e automações para e-commerce, realizando atividades com manutenção e implementação de melhorias em lojas Shopify, utilizando HTML, CSS, JavaScript, Liquid e integrações com ferramentas externas.
+Sou formado em Análise e Desenvolvimento de Sistemas pela UNIESP e atualmente estou cursando Engenharia de Software pela Uninter. estou focando minha carreira em desenvolvimento web, como fullstack, no meu trabalho atual na Teeva trabalho atuo na área do Shopify e automações para e-commerce, realizando atividades com manutenção e implementação de melhorias em lojas Shopify, utilizando HTML, CSS, JavaScript, Liquid e integrações com ferramentas externas.
 
 ## 🚀 Tecnologias que uso
 
