@@ -4,6 +4,7 @@ I hold a degree in Systems Analysis and Development from UNIESP and am currently
 Currently, I work at Teeva Official, specializing in Shopify development and e-commerce automations. My day-to-day involves implementing store improvements, building custom features with JavaScript and Liquid, and integrating external tools. Recently, I have also expanded my skill set into Generative AI by completing the Gen AI track by Codédex, exploring how to leverage AI models and prompt engineering to build smarter applications.
 
 🚀 Tech Stack & Tools
+
 JavaScript (React.js, Node.js)
 
 Python
