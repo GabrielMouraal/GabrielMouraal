@@ -1,50 +1,37 @@
-Hi, I'm Gabriel Moura 👋
-I hold a degree in Systems Analysis and Development from UNIESP and am currently on my first semester at my Bachelor's in Software Engineering at Uninter. My career is focused on becoming a Software Engineering.
+# Hi, I'm Gabriel Moura 👋
 
-Currently, I work at Teeva Official, specializing in Shopify development and e-commerce automations. My day-to-day involves implementing store improvements, building custom features with JavaScript and Liquid, and integrating external tools. Recently, I have also expanded my skill set into Generative AI by completing the Gen AI track by Codédex, exploring how to leverage AI models and prompt engineering to build smarter applications.
+Software Engineer | AI & Automation Specialist
 
-🚀 Tech Stack & Tools
+I hold a degree in Systems Analysis and Development (UNIESP) and am currently a Bachelor's in Software Engineering (Uninter). My focus is on software architecture, intelligent automations, and LLM-powered applications.
 
-JavaScript (React.js, Node.js)
+Currently working at Teeva Official, specializing in Shopify infrastructure, full-stack solutions, and custom integrations. I combine core software engineering principles with Generative AI (RAG, Vision, IDP, and Structured Outputs) to build scalable, automated pipelines.
 
-Python
+---
 
-Generative AI
+### 🛠️ Tech Stack & Skills
 
-Shopify / Liquid
+* **Languages & Core:** Python, JavaScript (Node.js, React.js), Liquid, HTML5/CSS3
+* **AI & Automation:** OpenAI API (GPT-4o/Vision, JSON Schema / Structured Outputs), Make.com (Webhooks, Routing, Fallbacks), Exa AI API
+* **Architecture & APIs:** REST APIs, Event-Driven Workflows, Automated Data Pipelines, Base64 Processing, IDP (Intelligent Document Processing)
+* **E-Commerce & Tools:** Shopify Development, Git & GitHub, Environment Configuration, VS Code
 
-REST APIs
+---
 
-Git & GitHub
+### 🚀 Key Projects
 
-🛒 E-commerce & Practical Experience
-I have strong hands-on experience developing and maintaining scalable virtual stores, including:
+#### 🤖 AI & Automation
+* **Intelligent Document Processing (IDP) Pipeline:** Automated OCR/Vision processing engine using Python, Base64 payload encoding, OpenAI GPT-4o-mini Vision, and Make.com routers for document validation and financial extraction.
+* **AI Support Ticket Triaging:** End-to-end support automation system built with Python and Make.com that extracts structured JSON metadata via OpenAI LLMs to automatically classify and route customer inquiries.
+* **AI Documentation Searcher:** Python CLI tool leveraging Exa AI API to query trusted developer domains (GitHub, StackOverflow, official docs) directly in the terminal with secure API key management.
 
-Creation and deep customization of Shopify themes.
+#### 🛒 Software & E-Commerce Engineering
+* **Teeva Dashboard:** Centralized data visualization dashboard built to optimize store management and internal analytics.
+* **Teeva Inventory:** Inventory control system developed for real-time stock tracking and logistics optimization.
+* **Weather App:** Dynamic JavaScript application consuming real-time climate REST APIs.
 
-Integration with third-party applications (checkout flows, shipping, affiliates, and analytics).
+---
 
-Event tracking and data integration via REST APIs.
+### 📫 Connect with Me
 
-Functional troubleshooting and performance optimization for high-conversion e-commerce environments.
-
-📌 Featured Projects
-Teeva Dashboard
-A custom dashboard developed to centralize data visualization and streamline store management for Teeva.
-
-Teeva Inventory (Estoque Teeva)
-A system dedicated to efficient inventory control and stock organization.
-
-Weather App
-A dynamic weather application built with JavaScript that consumes external climate APIs to fetch real-time city data.
-
-AI Documentation Searcher
-A Python-based CLI tool powered by the Exa AI API that filters search queries exclusively through trusted developer domains (like Stack Overflow, GitHub, and official docs). It returns clean, relevant coding solutions directly in the terminal and features secure API key management using environment variables.
-
-Restaurant Menu
-A responsive digital frontend interface designed for online restaurant menus.
-
-📫 Let's Connect
-LinkedIn: linkedin.com/in/gabrielmouraal/
-
-Email: gabrielmouraalm@gmail.com
+* **LinkedIn:** (https://linkedin.com/in/gabrielmouraal/)
+* **Email:** gabrielmouraalm@gmail.com
