@@ -1,37 +1,40 @@
-# Hi, I'm Gabriel Moura 👋
+# Hi, I'm Gabriel Moura 
 
-Software Engineer | AI & Automation Specialist
+### **AI Engineer | LangGraph | Advanced RAG Engines | FastAPI | GCP**
 
-I hold a degree in Systems Analysis and Development (UNIESP) and am currently a Bachelor's in Software Engineering (Uninter). My focus is on software architecture, intelligent automations, and LLM-powered applications.
+I am a Software Engineer specialized in Artificial Intelligence, Agentic Architectures, and Advanced Vector Retrieval Systems (RAG). 
 
-Currently working at Teeva Official, specializing in Shopify infrastructure, full-stack solutions, and custom integrations. I combine core software engineering principles with Generative AI (RAG, Vision, IDP, and Structured Outputs) to build scalable, automated pipelines.
-
----
-
-### 🛠️ Tech Stack & Skills
-
-* **Languages & Core:** Python, JavaScript (Node.js, React.js), Liquid, HTML5/CSS3
-* **AI & Automation:** OpenAI API (GPT-4o/Vision, JSON Schema / Structured Outputs), Make.com (Webhooks, Routing, Fallbacks), Exa AI API
-* **Architecture & APIs:** REST APIs, Event-Driven Workflows, Automated Data Pipelines, Base64 Processing, IDP (Intelligent Document Processing)
-* **E-Commerce & Tools:** Shopify Development, Git & GitHub, Environment Configuration, VS Code
+My work focuses on building production-ready autonomous agents, implementing **Human-in-the-Loop (HITL)** governance, and deploying scalable LLM microservices using **LangGraph**, **FastAPI**, **Docker**, and **Google Cloud Platform (GCP)**.
 
 ---
 
-### 🚀 Key Projects
+### 🛠️ Tech Stack & Core Competencies
 
-#### 🤖 AI & Automation
-* **Intelligent Document Processing (IDP) Pipeline:** Automated OCR/Vision processing engine using Python, Base64 payload encoding, OpenAI GPT-4o-mini Vision, and Make.com routers for document validation and financial extraction.
-* **AI Support Ticket Triaging:** End-to-end support automation system built with Python and Make.com that extracts structured JSON metadata via OpenAI LLMs to automatically classify and route customer inquiries.
-* **AI Documentation Searcher:** Python CLI tool leveraging Exa AI API to query trusted developer domains (GitHub, StackOverflow, official docs) directly in the terminal with secure API key management.
-
-#### 🛒 Software & E-Commerce Engineering
-* **Teeva Dashboard:** Centralized data visualization dashboard built to optimize store management and internal analytics.
-* **Teeva Inventory:** Inventory control system developed for real-time stock tracking and logistics optimization.
-* **Weather App:** Dynamic JavaScript application consuming real-time climate REST APIs.
+* **Agentic Frameworks & AI:** LangGraph, LangChain, Autonomous Agents, Human-in-the-Loop (HITL), Model Context Protocol (MCP), Function Calling, Structured Outputs.
+* **RAG & Vector Retrieval:** Hybrid Search (Dense + Sparse/BM25), Corrective RAG (CRAG), Reranking, ChromaDB, OpenAI Embeddings.
+* **Backend & Cloud Infrastructure:** Python, FastAPI, Pydantic, Uvicorn, Docker, GCP (Cloud Run), REST APIs, AsyncIO.
+* **Software Engineering:** Python, JavaScript, Node.js, SQL, Webhooks, Event-Driven Architecture, Git/GitHub.
 
 ---
 
-### 📫 Connect with Me
+### 🚀 Key AI Engineering Projects
 
-* **LinkedIn:** (https://linkedin.com/in/gabrielmouraal/)
+#### 🤖 [Autonomous AI Agent with Human-in-the-Loop & MCP](https://github.com/GabrielMouraal/agent-hitl-mcp)
+* An operational support agent built with **LangGraph** featuring state graph orchestration and dynamic conditional routing.
+* Features **Human-in-the-Loop (HITL)** breakpoints via `MemorySaver` to pause high-value operations (> R$ 100) for async manager approval via a **FastAPI** REST endpoint.
+* Integrated with the **Model Context Protocol (MCP)** for decoupled tool execution and secure database access.
+
+#### 🔍 [Advanced RAG Engine (Hybrid Search, CRAG & GCP Cloud Run)](https://github.com/GabrielMouraal/advanced-rag-gcp)
+* Production-grade RAG engine combining **Dense Retrieval (ChromaDB)** and **Sparse Retrieval (BM25)** for high-precision technical documentation search.
+* Implements **Corrective RAG (CRAG)** with Pydantic structured evaluation to eliminate out-of-scope answers and prevent LLM hallucinations.
+* Containerized with **Docker** and pre-configured for serverless deployment on **Google Cloud Platform (GCP Cloud Run)**.
+
+#### 📄 [Intelligent Document Processing (IDP) Pipeline](https://github.com/GabrielMouraal/extrator-documentos-idp-ia)
+* Automated OCR and financial extraction engine using Python, Base64 encoding, OpenAI GPT-4o Vision, and JSON Schema validation.
+
+---
+
+### 📬 Connect with Me
+
+* **LinkedIn:** https://linkedin.com/in/gabrielmouraal
 * **Email:** gabrielmouraalm@gmail.com
